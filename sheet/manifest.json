@@ -1,0 +1,16 @@
+{
+  "name": "Лист героя",
+  "version": "0.1.0",
+  "manifest_version": 1,
+  "author": "Solo and Single",
+  "description": "Лист персонажа D&D 5e (2024) на русском: броски, HP, ячейки, выбор героя",
+  "icon": "/codm-owlbear/sheet/icon.svg",
+  "action": {
+    "title": "Лист героя",
+    "icon": "/codm-owlbear/sheet/icon.svg",
+    "popover": "/codm-owlbear/sheet/index.html",
+    "height": 640,
+    "width": 400
+  },
+  "background_url": "/codm-owlbear/sheet/background.html"
+}

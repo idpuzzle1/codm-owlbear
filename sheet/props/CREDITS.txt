@@ -1,0 +1,10 @@
+Иконки объектов — game-icons.net, лицензия CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/).
+Перекрашены (светлая заливка, тёмный контур) и переведены в PNG 256×256.
+Авторы: Delapouite (https://delapouite.com) — barrel, barricade, berry-bush, bookshelf, cage, camping-tent, chest,
+high-grass, hole, horse-head, ladder, log, mushrooms, old-wagon, round-straw-bale, sleeping-bag, stairs, stakes-fence,
+stone-pile, table, torch, well, wheelbarrow, wooden-crate;
+Lorc (http://lorcblog.blogspot.com) — campfire, cauldron, coffin, crossed-bones, dead-wood, oak, pine-tree, ribcage,
+rock, spider-web, stone-block;
+Skoll — donkey.
+
+Изменения: иконки перекрашены и помещены на светлую плашку (2026-12-12).

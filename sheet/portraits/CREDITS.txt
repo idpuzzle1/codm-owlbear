@@ -1,0 +1,8 @@
+Портреты героев — обрезаны в круг, добавлены фон и рамка.
+arjhan.png — «Dragon like character design», автор hcjrArt, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/); перекрашен в серебро. Источник: https://opengameart.org/node/146153
+tibble.png — «Fantasy Portrait Pack», автор Ravenmore, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/). Источник: https://opengameart.org/node/24655
+kadence.png — «Cute Bard», автор Justin Nichol, CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/); производная работа распространяется на тех же условиях. Источник: https://opengameart.org/content/cute-bard
+sildar.png, karn.png, orian.png, pip.png, glasstaff.png, redbrand.png — серия «Cute …» (Cute Warrior, Cute Barbarian, Cute Cleric, Cute Rogue, Cute Wizard), автор Justin Nichol, CC BY-SA 3.0; redbrand.png — Cute Rogue, перекрашен в красный. Источники: https://opengameart.org/content/cute-warrior , https://opengameart.org/content/cute-barbarian , https://opengameart.org/content/cute-cleric , https://opengameart.org/content/cute-rogue , https://opengameart.org/content/cute-wizard
+skeleton.png — «Skeleton & Mummy Portrait», автор Toeholds, CC BY 3.0. Источник: https://opengameart.org/content/skeleton-mummy-portrait
+droop.png — «Fool Goblin Shaman», автор Buch, GPL 2.0 (https://www.gnu.org/licenses/old-licenses/gpl-2.0.html). Источник: https://opengameart.org/content/fool-goblin-shaman
+bugbear.png, nothic.png — game-icons.net: «Ogre» (Delapouite), «Cyclops» (Lorc), CC BY 3.0.
